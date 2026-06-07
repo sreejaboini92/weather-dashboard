@@ -10,7 +10,7 @@ https://weather-dashboard-59n24leam-sreeja-boini.vercel.app
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 - React.js
 - Vite
 - JavaScript (ES6+)
