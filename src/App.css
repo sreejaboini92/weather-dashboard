@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN BACKGROUND */
+.app {
+  min-height: 100vh;
+  text-align: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  color: #111827;
+}
+
+/* DARK MODE */
+.app.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.top-bar h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* INPUT SECTION */
+form {
+  margin-top: 20px;
+}
+
+input {
+  padding: 12px;
+  width: 220px;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  outline: none;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 14px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* SEARCH BUTTON */
+form button {
+  background: #2563eb;
+  color: white;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+/* LOCATION BUTTON */
+.location-btn {
+  margin-top: 15px;
+  background: #f59e0b;
+  color: white;
+}
+
+.location-btn:hover {
+  background: #d97706;
+}
+
+/* CARD */
+.card {
+  margin-top: 25px;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  width: 260px;
+  margin-left: auto;
+  margin-right: auto;
+
+  /* IMPORTANT FIX (visibility) */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  color: #111827;
+}
+
+/* DARK MODE CARD */
+.app.dark .card {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+/* WEATHER ICON */
+.card h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+/* ERROR */
+.error {
+  color: #ef4444;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* LOADING */
+p {
+  font-size: 1rem;
+}
+.card h2 {
+  color: #111827;   
+  font-weight: bold;
+}
+.card h3 {
+  color: #1d4ed8;   
+  font-size: 2rem;
+}
+.card p {
+  color: #374151;   
+}
+.app.dark .card h2 {
+  color: #f8fafc;
+}
+
+.app.dark .card p {
+  color: #cbd5e1;
+}
